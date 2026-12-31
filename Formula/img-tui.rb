@@ -5,6 +5,12 @@ class ImgTui < Formula
   sha256 "65d31c3a47673e521aeca5ea77cb5ba795435f9ea3b79d610fd914ba14bc392d"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/bpppoh/homebrew-tap/releases/download/bottles-img-tui-1.1.0"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "2be240aea3c8faf44dc7112929e11b04a35e1c3503f2ecd6ae6f6be2ccc2a78e"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:  "0ba9466fdcbd3b97aaa44283c25b94f2a564e07d082ba936ad23b8077aafe0c5"
+  end
+
   depends_on "ffmpeg"
   depends_on "gifsicle"
   depends_on "mozjpeg"
